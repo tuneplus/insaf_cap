@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Insafcap | Professional Bosh Kiyimlar</title>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-mode">
+
+    <nav class="navbar">
+        <div class="logo">INSAF<span>CAP</span></div>
+        <div class="nav-right">
+            <button id="theme-toggle" class="theme-btn">
+                <i class="fas fa-moon"></i>
+                <i class="fas fa-sun"></i>
+            </button>
+            <a href="https://t.me/nurbekinf" target="_blank" class="tele-link">
+                <i class="fab fa-telegram"></i> @nurbekinf
+            </a>
+        </div>
+    </nav>
+
+    <header class="hero" style="background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('3.jpg') center/cover;">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>BU SHUNCHAKI XARAKTER!</h1>
+            <p>Trenddagi kepkalar — yozda quyoshdan, qishda sovuqdan asraydi.</p>
+            <button onclick="scrollToKatalog()" class="btn-main">Kolleksiyani ko'rish</button>
+        </div>
+    </header>
+
+    <section id="katalog" class="container">
+        <h2 class="section-title">Bizning modellar</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="badge">TOP</div>
+                <img src="3.jpg" alt="Premium Snapback">
+                <div class="card-info">
+                    <h3>PREMIUM SNAPBACK</h3>
+                    <p class="price">180,000 UZS</p>
+                    <div class="btn-group">
+                        <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                        <button onclick="buyNow('Premium Snapback')" class="btn-buy">
+                            <i class="fab fa-telegram-plane"></i> BUYURTMA
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <img src="7.jpg" alt="Sport Edition">
+                <div class="card-info">
+                    <h3>SPORT EDITION</h3>
+                    <p class="price">150,000 UZS</p>
+                    <div class="btn-group">
+                        <button class="btn-icon"><i class="fas fa-shopping-cart"></i></button>
+                        <button onclick="buyNow('Sport Edition')" class="btn-buy">
+                            <i class="fab fa-telegram-plane"></i> BUYURTMA
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="instagram-section">
+        <h2 class="section-title">Bizni <span>Instagram</span>da kuzating</h2>
+        <div class="insta-grid">
+            <img src="1.jpg" alt="Insta 1">
+            <img src="2.jpg" alt="Insta 2">
+            <img src="6.jpg" alt="Insta 3">
+            <img src="3.jpg" alt="Insta 4">
+        </div>
+        <button onclick="openInstagram()" class="btn-outline">
+            <i class="fab fa-instagram"></i> PROFILGA O'TISH
+        </button>
+    </section>
+
+    <footer class="footer">
+        <p>Manzil: Abu sahiy 4-31 do'kon</p>
+        <p>&copy; 2026 INSAFCAP - Barcha huquqlar himoyalangan</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
